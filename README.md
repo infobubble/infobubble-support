@@ -1,6 +1,6 @@
 # InfoBubble
-## News reader and AI filter for macOS, with a built-in database of news websites and podcasts
-#### https://apps.apple.com/app/id6752404003 | macOS 26.0+
+#### News reader & filter for macOS, with a built-in database of news websites and podcasts
+##### https://apps.apple.com/app/id6752404003 | macOS 26.0+
 
 ![Main screen of the app](docs/assets/handbook/main-window.png)
 
